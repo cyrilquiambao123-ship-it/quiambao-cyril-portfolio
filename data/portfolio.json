@@ -1,0 +1,138 @@
+{
+  "personalInfo": {
+    "name": "Cyril Young S. Quiambao",
+    "shortName": "Cyril Quiambao",
+    "initials": "CQ",
+    "title": "BSIT student, web developer, and graphic designer",
+    "summary": [
+      "I'm a third-year Bachelor of Science in Information Technology student at Caraga State University in Butuan City.",
+      "I started out doing freelance graphic design, and I now build the systems behind the screen as well: normalized database schemas, REST API specifications, web apps, and real-time computer vision in Python."
+    ],
+    "facts": [
+      { "label": "Based in", "value": "Butuan City, Philippines" },
+      { "label": "Studying", "value": "BS Information Technology, Caraga State University" },
+      { "label": "Year level", "value": "3rd year" }
+    ],
+    "email": "cyrilquiambao123@gmail.com",
+    "profileImage": "images/profile.jpg",
+    "profileImageAlt": "Portrait photo of Cyril Young S. Quiambao",
+    "contactNote": "Have a question about one of my projects, or want to work together on a design or development task? Send me an email or find me on GitHub."
+  },
+  "socialLinks": [
+    {
+      "platform": "GitHub",
+      "label": "cyrilquiambao123-ship-it",
+      "url": "https://github.com/cyrilquiambao123-ship-it",
+      "icon": "code"
+    },
+    {
+      "platform": "Email",
+      "label": "cyrilquiambao123@gmail.com",
+      "url": "mailto:cyrilquiambao123@gmail.com",
+      "icon": "email"
+    },
+    {
+      "platform": "Portfolio source code",
+      "label": "quiambao-cyril-portfolio",
+      "url": "https://github.com/cyrilquiambao123-ship-it/quiambao-cyril-portfolio",
+      "icon": "repo"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming languages",
+      "items": ["Python", "Java", "C", "JavaScript"]
+    },
+    {
+      "category": "Web and backend",
+      "items": ["HTML5", "CSS3", "Nuxt 3", "NestJS", "REST API design"]
+    },
+    {
+      "category": "Databases",
+      "items": ["PostgreSQL", "MySQL", "ER modeling", "Normalization to 3NF"]
+    },
+    {
+      "category": "Computer vision",
+      "items": ["OpenCV", "Contour detection", "Shape classification", "Color classification"]
+    },
+    {
+      "category": "Graphic design",
+      "items": ["Freelance graphic design", "Layout and typography", "Visual identity"]
+    },
+    {
+      "category": "Networking",
+      "items": ["Networking fundamentals", "IP addressing and subnetting", "Network configuration"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "degree": "Bachelor of Science in Information Technology",
+      "location": "Butuan City, Philippines",
+      "startYear": "2024",
+      "endYear": "Present",
+      "status": "3rd year",
+      "details": [
+        "Coursework and projects in database systems (PostgreSQL and MySQL), web development (NestJS and Nuxt 3), programming in C, Java, and Python, and computer networking."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Boardly",
+      "category": "Web app",
+      "status": "In development",
+      "statusTone": "progress",
+      "summary": "A boarding house availability and management system with separate tenant and landlord portals.",
+      "description": "A web-based boarding house availability and management system with separate tenant and landlord portals. Tenants see which rooms are available and submit GCash or cash payment receipts; landlords track rooms and occupancy and verify each submitted receipt.",
+      "highlights": [
+        "Tenant portal for checking room availability and submitting payment receipts",
+        "Landlord portal for tracking rooms and occupancy",
+        "Verification of GCash and cash payment receipts by the landlord"
+      ],
+      "image": "images/project1.jpg",
+      "imageAlt": "Screenshot of the Boardly web app showing boarding house rooms and their availability status",
+      "technologies": ["React", "Vite", "JavaScript", "CSS"],
+      "link": "https://github.com/cyrilquiambao123-ship-it/boardly-website",
+      "linkLabel": "View repository"
+    },
+    {
+      "title": "Virtual Shape & Color Sorter",
+      "category": "Computer vision",
+      "status": "Completed",
+      "statusTone": "done",
+      "summary": "A Python and OpenCV program that classifies objects by shape and color in real time.",
+      "description": "A Python and OpenCV program that processes a live camera feed, finds object contours inside a defined scanning zone, and classifies each object by shape and color in real time.",
+      "highlights": [
+        "Processes a live camera feed frame by frame",
+        "Detects object contours only inside a defined scanning zone",
+        "Labels each detected object with its shape and color"
+      ],
+      "image": "images/project2.jpg",
+      "imageAlt": "Detection output of the Virtual Shape and Color Sorter: objects inside the scanning zone are outlined along their contours and labeled with their detected shape and color",
+      "technologies": ["Python", "OpenCV", "NumPy"],
+      "link": "https://github.com/cyrilquiambao123-ship-it/Virtual-Shape-and-Color-Sorter",
+      "linkLabel": "View repository"
+    },
+    {
+      "title": "UniMerch: 14-Table 3NF Database & Backend Architecture Design",
+      "category": "Database and backend",
+      "status": "Schema and API spec complete; backend in progress",
+      "statusTone": "progress",
+      "summary": "A completed 14-table PostgreSQL schema and REST API specification for a campus merchandise ordering system; the backend is in progress.",
+      "description": "Database and backend design for UniMerch, a campus merchandise ordering system for Caraga State University built with my team. Completed: a 14-table PostgreSQL schema normalized to third normal form (3NF), its entity-relationship diagram, and a REST API specification. The backend that implements this specification is still in progress and has not been deployed.",
+      "highlights": [
+        "Complete: 14-table PostgreSQL schema normalized to 3NF",
+        "Complete: entity-relationship diagram of all tables and relationships",
+        "Complete: REST API specification for the system",
+        "In progress: backend implementation (not yet deployed)"
+      ],
+      "image": "images/project3.jpg",
+      "imageAlt": "Entity-relationship diagram of the 14-table UniMerch database, showing each table with its columns and the relationships between tables",
+      "imageFit": "contain",
+      "technologies": ["PostgreSQL", "NestJS", "REST API design", "ER modeling", "3NF normalization"],
+      "link": "https://github.com/cyrilquiambao123-ship-it/UniMerch",
+      "linkLabel": "View repository"
+    }
+  ]
+}
